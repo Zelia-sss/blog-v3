@@ -3,7 +3,7 @@ title: Linux指令
 description: 常用的linux指令
 date: 2026-12-23 11:27:25
 updated: 2026-12-23 11:27:25
-image: https://zelia-avatar-1471520438.cos.ap-guangzhou.myqcloud.com/blog/images/dc818a4f71768f9c47e3648fb6a75b2d.jpg
+image: https://zelia-avatar-1471520438.cos.ap-guangzhou.myqcloud.com/blog/images/960c76de33b5e6713d82fdb878ad6179.jpg
 categories: [study]
 tags: [Linux,study]
 ---
